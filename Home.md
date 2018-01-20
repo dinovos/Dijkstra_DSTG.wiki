@@ -20,11 +20,15 @@ Pritiskom na slike dobivaju se uvećani pregledi istih. U dijelu za izračun kor
 <img src="https://raw.githubusercontent.com/dinovos/Dijkstra_DSTG/master/img/sl1.png"></img>
 </p>
 
+### 2. Izgled rješenja
+
+Nakon što korisnik odabere vrh koji će biti polazna točka i klika na gumb "Izračunaj" u textbox-u se ispisuju najkraće udaljenosti od odabranog vrha.
+
 <p align="center">
 <img src="https://raw.githubusercontent.com/dinovos/Dijkstra_DSTG/master/img/sl5.png"></img>
 </p>
 
-### 2. Prikaz optičke mreže
+### 3. Prikaz optičke mreže
 
 U prikazu optičke mreže vrhovima koji predstavljaju gradove pridružene su vrijednosti od 0 do 39. Gradovi u ovom slučaju predstavljaju vrhove grafa na kojem provodimo Dijkstrin algoritam. Bridovima su dodijeljene nenegativne vrijednosti koje predstavljaju udaljenosti između vrhova.
 
@@ -33,7 +37,7 @@ U prikazu optičke mreže vrhovima koji predstavljaju gradove pridružene su vri
 </p>
 
 
-### 3. Prikaz matrice 
+### 4. Prikaz matrice 
 
 Matrica je dobivena iz grafa sa slike iznad. Matrica prikazuje koji su vrhovi međusobno povezani i kolika je težina te veze. U ovom slučaju kada imamo 40 vrhova, imamo 1600 vrijednosti unutar matrice, pošto je matrica kvadratna.
 
